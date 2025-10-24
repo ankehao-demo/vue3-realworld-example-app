@@ -9,6 +9,7 @@
       "src/*": ["./src/*"],
       "page-objects/*": ["./playwright/page-objects/*"]
     },
+    "types": ["node", "@testing-library/jest-dom"],
     "noEmit": false,
     "isolatedModules": false
   },
